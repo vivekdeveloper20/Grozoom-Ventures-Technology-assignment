@@ -1,0 +1,15 @@
+auth_token: "aW50ZXJuOjoxMjM0"
+timestamp: "1765300383"
+signature: "6ef481c980ea09f56e97d6212cffddeb"
+
+
+-------------------
+const APP_SECRET = "X9_Pc3_Salt_v2";
+
+
+
+Answer ::: 
+
+--- Response ---
+Status: 200
+Body: {"flag":"FLAG{WEB_SCRAPER_PRO_2025}","message":"Welcome, Engineer.","success":true}
